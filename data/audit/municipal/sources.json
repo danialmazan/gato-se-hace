@@ -1,0 +1,110 @@
+{
+  "2008-barrio-birth.xls": {
+    "url": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Publicaciones/DemograPobla/PadronMunHab/1Enero2008/Pobene08/LugNac/Tabla%2016_DB_07N.xls",
+    "sha256": "eebab8df658ba39a5050ed9b74f56e70ecec454fcc797a0f4b6447317caecf00"
+  },
+  "2008-prov-birth.xls": {
+    "url": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Publicaciones/DemograPobla/PadronMunHab/1Enero2008/Pobene08/LugNac/Tabla%2017_D_07N.xls",
+    "sha256": "267f355cbaa2b928db2db53ac90617441245d7749cd6cd8d66bab5c32ea096ac"
+  },
+  "2008-sec-birth.xls": {
+    "url": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Publicaciones/DemograPobla/PadronMunHab/1Enero2008/Pobene08/LugNac/Tabla%2019_DS_07N.xls",
+    "sha256": "3067cd3049bbd432f7a5e630e84970906cb2f0f238082f4ce69fdfe1c5ecacae"
+  },
+  "2008-sec-nat.xls": {
+    "url": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Publicaciones/DemograPobla/PadronMunHab/1Enero2008/Pobene08/Nacion/Fic/Tabla%2008_DS_07N.xls",
+    "sha256": "c0d562204a2a4c334eaf3d1efc0bfdb596ff6e4a8f4099ed6a15f614b60b3076"
+  },
+  "20200101_estructura_demografica.zip": {
+    "url": "https://geoportal.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ESTADISTICA/ESTRUCTURA_DEMOGRAFICA/20200101_estructura_demografica.zip",
+    "sha256": "b313d870d815bc22aed2ff6a363c3173769085b7517c9a8ff1a7d67d07543bc5"
+  },
+  "20210101_estructura_demografica.zip": {
+    "url": "https://geoportal.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ESTADISTICA/ESTRUCTURA_DEMOGRAFICA/20210101_estructura_demografica.zip",
+    "sha256": "890dfd14eb752c6d9bbdbe9448515cf2cf8e448ded53437e2821b06391753ee7"
+  },
+  "20220101_estructura_demografica.zip": {
+    "url": "https://geoportal.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ESTADISTICA/ESTRUCTURA_DEMOGRAFICA/20220101_estructura_demografica.zip",
+    "sha256": "7d1c76e37da24786e9f382e0766215d70de8a5e14b5ce1d4b575c38a4ccad90b"
+  },
+  "20230101_estructura_demografica.zip": {
+    "url": "https://geoportal.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ESTADISTICA/ESTRUCTURA_DEMOGRAFICA/20230101_estructura_demografica.zip",
+    "sha256": "0803893a5198ce02b645de0c2bc1300f06f46a88a7051fc4987a814ebe625a9c"
+  },
+  "20240101_estructura_demografica.zip": {
+    "url": "https://geoportal.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ESTADISTICA/ESTRUCTURA_DEMOGRAFICA/20240101_estructura_demografica.zip",
+    "sha256": "4606537077681f51f14320ec944f37d00eab30901af857cb2e1110a155d78e89"
+  },
+  "20250101_estructura_demografica.zip": {
+    "url": "https://geoportal.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ESTADISTICA/ESTRUCTURA_DEMOGRAFICA/20250101_estructura_demografica.zip",
+    "sha256": "88c5cfc5da4b44adf55a71787c8e0679d86f185fd3f6cabfbb9522e896276d93"
+  },
+  "20260101_estructura_demografica.zip": {
+    "url": "https://geoportal.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/ESTADISTICA/ESTRUCTURA_DEMOGRAFICA/20260101_estructura_demografica.zip",
+    "sha256": "2592951b13bd68a2fdba8dc55c408df95a07d96ec3da221b00caa376a5802eb6"
+  },
+  "C14130826.xlsx": {
+    "url": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Demograf%C3%ADa%20y%20poblaci%C3%B3n/Cifras%20de%20poblaci%C3%B3n/PMH/Caracter%C3%ADsticas/Nacionalidad/C14130826.xlsx",
+    "sha256": "566f81aace5c07389b398ccef414d8014b30283082fd6b5a6a8b24762796e8fb"
+  },
+  "C14130926.xlsx": {
+    "url": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Demograf%C3%ADa%20y%20poblaci%C3%B3n/Cifras%20de%20poblaci%C3%B3n/PMH/Caracter%C3%ADsticas/Nacionalidad/C14130926.xlsx",
+    "sha256": "35aa044f1faef1f3035948bd3b5f2fedf1b59ff99a11d83243642ad0bad52b03"
+  },
+  "C14140325.xlsx": {
+    "url": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Demograf%C3%ADa%20y%20poblaci%C3%B3n/Cifras%20de%20poblaci%C3%B3n/PMH/Caracter%C3%ADsticas/Lugar%20de%20Nacimiento/C14140325.xlsx",
+    "sha256": "cedef350b79b78958a233eba2ad6b813f471f4e3a7486fbe53523cdca108b25b"
+  },
+  "C14140326.xlsx": {
+    "url": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Demograf%C3%ADa%20y%20poblaci%C3%B3n/Cifras%20de%20poblaci%C3%B3n/PMH/Caracter%C3%ADsticas/Lugar%20de%20Nacimiento/C14140326.xlsx",
+    "sha256": "53a3926bd4207d5ab6851b62f08e50da756e5a191359e529cfd315c961561c81"
+  },
+  "C14140425.xlsx": {
+    "url": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Demograf%C3%ADa%20y%20poblaci%C3%B3n/Cifras%20de%20poblaci%C3%B3n/PMH/Caracter%C3%ADsticas/Lugar%20de%20Nacimiento/C14140425.xlsx",
+    "sha256": "8686f728edd134c1bb2350ada3d8a76861a925033fece02b2f065f153d8675a5"
+  },
+  "C14140426.xlsx": {
+    "url": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Demograf%C3%ADa%20y%20poblaci%C3%B3n/Cifras%20de%20poblaci%C3%B3n/PMH/Caracter%C3%ADsticas/Lugar%20de%20Nacimiento/C14140426.xlsx",
+    "sha256": "994d5e405e05665ad9be053307ed849f51afbfedfbe33d99fd2a7b00fbf93df2"
+  },
+  "C14140525.xlsx": {
+    "url": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Demograf%C3%ADa%20y%20poblaci%C3%B3n/Cifras%20de%20poblaci%C3%B3n/PMH/Caracter%C3%ADsticas/Lugar%20de%20Nacimiento/C14140525.xlsx",
+    "sha256": "b318a59bec40c3967806ccbb29f97bd74904fee2f4d459af872e4b743a9560dd"
+  },
+  "C14140526.xlsx": {
+    "url": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Demograf%C3%ADa%20y%20poblaci%C3%B3n/Cifras%20de%20poblaci%C3%B3n/PMH/Caracter%C3%ADsticas/Lugar%20de%20Nacimiento/C14140526.xlsx",
+    "sha256": "38d84a1b96050a393ec0db34599e64950543cfed483d80c002dcb1600e136f95"
+  },
+  "C14141125.xlsx": {
+    "url": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Demograf%C3%ADa%20y%20poblaci%C3%B3n/Cifras%20de%20poblaci%C3%B3n/PMH/Caracter%C3%ADsticas/Lugar%20de%20Nacimiento/C14141125.xlsx",
+    "sha256": "30f2bdaa90f1609b5296b55f3c4377407673143739b7469193e9657e2d38647c"
+  },
+  "C14141126.xlsx": {
+    "url": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Demograf%C3%ADa%20y%20poblaci%C3%B3n/Cifras%20de%20poblaci%C3%B3n/PMH/Caracter%C3%ADsticas/Lugar%20de%20Nacimiento/C14141126.xlsx",
+    "sha256": "eb7b18817b189b0361bb04964ef6dbc37dc1b9a503affa512f815e2f7a6e8ab9"
+  },
+  "address-points.zip": {
+    "url": "https://geoportal.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/CALLEJERO/NDPS_VIGENTES/NDPS_VIGENTES_SHP.zip",
+    "sha256": "9539a59276f2ee0d8da5092ae6a397c91c4f6a0b79733e4b3fa3b3375e3ceef2"
+  },
+  "barrios.json": {
+    "url": "https://geoportal.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/LIMITES_ADMINISTRATIVOS/Barrios/TopoJSON/Barrios.json",
+    "sha256": "92a16bbe7c790cb53650ed538aae68fb82da5ec8ac249c400dd2503925920ac7"
+  },
+  "distritos.json": {
+    "url": "https://geoportal.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/LIMITES_ADMINISTRATIVOS/Distritos/TopoJSON/Distritos.json",
+    "sha256": "b2082936d7c8c051824d2c1a2aefeb1fdfda94f71b308f6b75c385f01707c616"
+  },
+  "divisiones.zip": {
+    "url": "https://geoportal.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/LIMITES_ADMINISTRATIVOS/Barrios/Historicos/Divisiones_Historicas.zip",
+    "sha256": "39717f9e1b7f04b9b59ed1a88b13e8906aa05068ea83b554d77903c755517132"
+  },
+  "history.xls": {
+    "url": "https://transparencia.madrid.es/UnidadesDescentralizadas/UDCEstadistica/Nuevaweb/Territorio%2C%20Clima%20y%20Medio%20Ambiente/Territorio/Seccionado%20Censal/Historia%20del%20seccionado/N140324.xls",
+    "sha256": "38ed0bfea6029b041363e8ba258beb329c1b24ece2c12228b2596a3ece4ecb3b"
+  },
+  "sections-shp.zip": {
+    "url": "https://geoportal.madrid.es/fsdescargas/IDEAM_WBGEOPORTAL/LIMITES_ADMINISTRATIVOS/Seccionado/Secciones_Censales.zip",
+    "sha256": "36c0bbe0913606cead6842b3b2dc31c6e812ccf474eab0443ed825565c105cb2"
+  }
+}

@@ -1,0 +1,9 @@
+City basemap data © OpenStreetMap contributors, licensed under the Open Database License (ODbL) 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Source: Geofabrik Madrid extract, replication timestamp 2026-12-10T21:21:06Z.
+https://download.geofabrik.de/europe/spain/madrid.html
+
+The derived database is distributed in public/data/city/ under the same licence.
+scripts/build_basemap.py documents the feature selection, projection and tiling.

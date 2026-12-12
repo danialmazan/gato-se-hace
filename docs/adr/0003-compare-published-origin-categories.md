@@ -1,0 +1,3 @@
+# Compare published origin categories
+
+The first map shows the foreign-born share from the binary birthplace count. Single-year leading-country views use every individually published country, shade the leading country by its advantage over the runner-up and use grey when an individual published group counts at least 1.5 times as many residents as the largest individually published country. Animated leader views restrict the named list to the 14 countries shared across sources. Origin concentration uses the largest of the 14 comparable countries as a share of all foreign-born residents or foreign nationals.

@@ -1,0 +1,21 @@
+{
+  "name": "gato-se-hace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "data:build": "python3 scripts/build_data.py && Rscript scripts/build_municipal.R"
+  },
+  "dependencies": {
+    "@fontsource/fraunces": "5.2.7",
+    "@fontsource/source-sans-3": "5.2.8",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "vite": "7.1.12"
+  }
+}

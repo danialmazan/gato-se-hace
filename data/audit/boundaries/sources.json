@@ -1,0 +1,82 @@
+{
+  "2007": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2007.zip",
+    "source_sha256": "96c01c23478b3ab22459d0e5d62800bba6c947bbd0b8df1cfc917abda23c9018"
+  },
+  "2008": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2008.zip",
+    "source_sha256": "1b268809b37b8b27edc9550dfe89322df78c73104ea79dfdf80de93e418f282c"
+  },
+  "2009": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2009.zip",
+    "source_sha256": "764b35577c57d6c35f630cb111ebae665c0248a4aa21c9ad6132666a1ba52fd0"
+  },
+  "2010": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2010.zip",
+    "source_sha256": "6d66f980cb2658beba247984bdd205658fe5ac1356d525aadbd01d9a10ae4d67"
+  },
+  "2011": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2011.zip",
+    "source_sha256": "e63c992f076f065e37b5bb540aa63c726012ae2b7da09e7057f713ed13624ba1"
+  },
+  "2012": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2012.zip",
+    "source_sha256": "772ad76b84e1b3bb9293a5595d2ccafa06f21a3a58ccc96a9ec5dadd99e46c4a"
+  },
+  "2013": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2013.zip",
+    "source_sha256": "abc55f4de7ce2e4cbba1257edb6999c9491993e0ec80922c10a6db10150b7581"
+  },
+  "2014": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2014.zip",
+    "source_sha256": "03150702103faacfd4dcaf368de4d167ea0296b33735b513378a06821c03e310"
+  },
+  "2015": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2015.zip",
+    "source_sha256": "50dda58ed4afb57c7f1f38e6b6b8150768efaa225bfc3a523b9c210a2a218c03"
+  },
+  "2016": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2016.zip",
+    "source_sha256": "3410af763bfe58d1b0f9c0d0038cbdd6417e0f3f6d0fce6a3e70bef64c84b3e1"
+  },
+  "2017": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2017.zip",
+    "source_sha256": "c618661a51a9c15786c15125473e803b08aeb1f5306e5f25d5813b95ba5d760f"
+  },
+  "2018": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2018.zip",
+    "source_sha256": "677bb8ec283bd4dd32b42921ef05044fb664f65da1c007f0bfcf08c922972cf6"
+  },
+  "2019": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2019.zip",
+    "source_sha256": "656119dadadb57ef3fa9d20a8ba33399fe606e553c9fef3fc338786e52fae967"
+  },
+  "2020": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2020.zip",
+    "source_sha256": "07544bb49256e9e9f290b6f459a0a833e69c97900eb840c3f5bbe863914ede6e"
+  },
+  "2021": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2021.zip",
+    "source_sha256": "03e1b38b8ad6c48157783b34a7d7a52ae1af1ee25c6b7e95e1c9dbfffbac1bcd"
+  },
+  "2022": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2022.zip",
+    "source_sha256": "0545f25c60a146fc4d6c15b53f9de03dcc91a5894305f802ce5d8464c60e8e28"
+  },
+  "2023": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2023.zip",
+    "source_sha256": "7a15e700a4592d793230441cfcb4b72e40979998aef019ca644389271886bf1f"
+  },
+  "2024": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2024.zip",
+    "source_sha256": "df931fa0d372808eb81abb2f2645ed5ecccbd6ed397b85db656980748ddd6bf7"
+  },
+  "2025": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2025.zip",
+    "source_sha256": "55c9da7e34d3bb3cb725400c35b58e72f4db2ea8321ef91237a89e708d2dbcc4"
+  },
+  "2026": {
+    "url": "https://www.ine.es/prodyser/cartografia/seccionado_2026.zip",
+    "source_sha256": "3132a7ea07eaf6183b59f66bfbbf7d379662e9cf2759284358e88cedcc035ed2"
+  }
+}

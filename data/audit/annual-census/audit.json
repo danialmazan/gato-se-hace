@@ -1,0 +1,192 @@
+{
+  "tables": {
+    "69211": {
+      "category_column": "Lugar de nacimiento",
+      "url": "https://www.ine.es/jaxiT3/files/t/csv_bdsc/69211.csv",
+      "source_bytes": 22500089,
+      "source_sha256": "965e8451d0f192badbaf0bb4595e1be464872d5a7c7d2d8b187d7c0365decccd"
+    },
+    "66428": {
+      "category_column": "País de nacimiento",
+      "url": "https://www.ine.es/jaxiT3/files/t/csv_bdsc/66428.csv",
+      "source_bytes": 160869287,
+      "source_sha256": "09ba689d5465826f52cd827d081fe2672c082cc6e42d4cc09975bf8e190e1b84"
+    },
+    "69210": {
+      "category_column": "Nacionalidad",
+      "url": "https://www.ine.es/jaxiT3/files/t/csv_bdsc/69210.csv",
+      "source_bytes": 22662588,
+      "source_sha256": "45b215ccecef50e12461c72eaba68806166e2e4fd6512809816289f1aa347116"
+    },
+    "66429": {
+      "category_column": "País de nacionalidad",
+      "url": "https://www.ine.es/jaxiT3/files/t/csv_bdsc/66429.csv",
+      "source_bytes": 168205404,
+      "source_sha256": "e7cd69170a2adce9c12a8c3c0e09809dd6fa071ac30da2f0c81093ddb038a72f"
+    },
+    "69212": {
+      "category_column": "Relación entre lugar de nacimiento y lugar de residencia",
+      "url": "https://www.ine.es/jaxiT3/files/t/csv_bdsc/69212.csv",
+      "source_bytes": 57612062,
+      "source_sha256": "5ae155a98ae8297f6202126ce48bacb11402e87ad779f3a81f158c6758bbfcf6"
+    }
+  },
+  "years": {
+    "2021": {
+      "populated_sections": 2443,
+      "unpublished_roster_slots": 53,
+      "residents": 3277451,
+      "foreign_born": 768149,
+      "foreign_nationality": 485168,
+      "named_foreign_births": 533406,
+      "named_birthplace_countries": [
+        "Argentina",
+        "Bolivia",
+        "China",
+        "Colombia",
+        "Cuba",
+        "Ecuador",
+        "Francia",
+        "Marruecos",
+        "Perú",
+        "Reino Unido",
+        "República Dominicana",
+        "Rumanía",
+        "Ucrania",
+        "Venezuela"
+      ],
+      "sections_with_named_leader_tie": 92,
+      "sections_where_a_group_equals_or_exceeds_the_named_leader": 1268
+    },
+    "2022": {
+      "populated_sections": 2443,
+      "unpublished_roster_slots": 53,
+      "residents": 3267027,
+      "foreign_born": 788065,
+      "foreign_nationality": 495786,
+      "named_foreign_births": 546825,
+      "named_birthplace_countries": [
+        "Argentina",
+        "Bolivia",
+        "China",
+        "Colombia",
+        "Cuba",
+        "Ecuador",
+        "Francia",
+        "Marruecos",
+        "Perú",
+        "Reino Unido",
+        "República Dominicana",
+        "Rumanía",
+        "Ucrania",
+        "Venezuela"
+      ],
+      "sections_with_named_leader_tie": 89,
+      "sections_where_a_group_equals_or_exceeds_the_named_leader": 1270
+    },
+    "2023": {
+      "populated_sections": 2450,
+      "unpublished_roster_slots": 46,
+      "residents": 3340176,
+      "foreign_born": 874250,
+      "foreign_nationality": 566241,
+      "named_foreign_births": 607921,
+      "named_birthplace_countries": [
+        "Argentina",
+        "Bolivia",
+        "China",
+        "Colombia",
+        "Cuba",
+        "Ecuador",
+        "Francia",
+        "Marruecos",
+        "Perú",
+        "Reino Unido",
+        "República Dominicana",
+        "Rumanía",
+        "Ucrania",
+        "Venezuela"
+      ],
+      "sections_with_named_leader_tie": 108,
+      "sections_where_a_group_equals_or_exceeds_the_named_leader": 1321
+    },
+    "2024": {
+      "populated_sections": 2450,
+      "unpublished_roster_slots": 46,
+      "residents": 3422416,
+      "foreign_born": 958437,
+      "foreign_nationality": 619086,
+      "named_foreign_births": 667879,
+      "named_birthplace_countries": [
+        "Argentina",
+        "Bolivia",
+        "China",
+        "Colombia",
+        "Cuba",
+        "Ecuador",
+        "Francia",
+        "Marruecos",
+        "Perú",
+        "Reino Unido",
+        "República Dominicana",
+        "Rumanía",
+        "Ucrania",
+        "Venezuela"
+      ],
+      "sections_with_named_leader_tie": 100,
+      "sections_where_a_group_equals_or_exceeds_the_named_leader": 1341
+    },
+    "2025": {
+      "populated_sections": 2462,
+      "unpublished_roster_slots": 34,
+      "residents": 3477497,
+      "foreign_born": 1017120,
+      "foreign_nationality": 655402,
+      "named_foreign_births": 707195,
+      "named_birthplace_countries": [
+        "Argentina",
+        "Bolivia",
+        "China",
+        "Colombia",
+        "Cuba",
+        "Ecuador",
+        "Francia",
+        "Marruecos",
+        "Perú",
+        "Reino Unido",
+        "República Dominicana",
+        "Rumanía",
+        "Ucrania",
+        "Venezuela"
+      ],
+      "sections_with_named_leader_tie": 74,
+      "sections_where_a_group_equals_or_exceeds_the_named_leader": 1331
+    },
+    "2026": {
+      "populated_sections": 2462,
+      "unpublished_roster_slots": 34,
+      "residents": 3472900,
+      "foreign_born": 1039680,
+      "foreign_nationality": 652266,
+      "named_foreign_births": 717028,
+      "named_birthplace_countries": [
+        "Argentina",
+        "Bolivia",
+        "China",
+        "Colombia",
+        "Cuba",
+        "Ecuador",
+        "Francia",
+        "Marruecos",
+        "Perú",
+        "Reino Unido",
+        "República Dominicana",
+        "Rumanía",
+        "Ucrania",
+        "Venezuela"
+      ],
+      "sections_with_named_leader_tie": 94,
+      "sections_where_a_group_equals_or_exceeds_the_named_leader": 1365
+    }
+  }
+}
