@@ -51,6 +51,14 @@ function getLocal(event, target) {
   return [event.clientX - bounds.left, event.clientY - bounds.top];
 }
 
+function zoomCamera(view, multiplier, position) {
+  const z = Math.max(.74, Math.min(160, view.z * multiplier));
+  const [px, py] = position ?? [view.cx, view.cy];
+  const factor = (1 - view.z / z) / view.scale;
+  return { x: view.x + (px - view.cx) * factor,
+    y: view.y + (py - view.cy) * factor, z };
+}
+
 export default function AtlasMap({ map, dataset, meta, year, copy, lang, options, selection, pinned,
   selectedKey, pinnedKey, camera, setCamera, onPick, onOutside, loading }) {
   const surface = useRef(null);
@@ -58,6 +66,8 @@ export default function AtlasMap({ map, dataset, meta, year, copy, lang, options
   const drag = useRef(null);
   const pointers = useRef(new Map());
   const pinch = useRef(null);
+  const labelLayout = useRef(null);
+  const [wheelZooming, setWheelZooming] = useState(false);
   const [size, setSize] = useState({ width: 0, height: 0 });
   const [hover, setHover] = useState(null);
   const prepared = useMemo(() => prepare(map), [map]);
@@ -158,7 +168,8 @@ export default function AtlasMap({ map, dataset, meta, year, copy, lang, options
     }
     ctx.restore();
 
-    cityLabels(ctx, city.tiles, view, size, districtNames);
+    labelLayout.current = cityLabels(ctx, city.tiles, view, size, districtNames,
+      wheelZooming ? labelLayout.current : null);
 
     const mark = (item, color) => {
       if (item?.kind !== 'address') return;
@@ -180,7 +191,7 @@ export default function AtlasMap({ map, dataset, meta, year, copy, lang, options
     mark(selection, '#243b30');
     mark(pinned, '#863c61');
   }, [view?.x, view?.y, view?.z, view?.scale, prepared, size, painted, selectedKey, pinnedKey,
-    hover?.key, year, meta, copy, selection, pinned, dataset, city.tiles, districtNames]);
+    hover?.key, year, meta, copy, selection, pinned, dataset, city.tiles, districtNames, wheelZooming]);
 
   function cursorAt(px, py) {
     if (!view || loading) return null;
@@ -199,25 +210,47 @@ export default function AtlasMap({ map, dataset, meta, year, copy, lang, options
     return found?.key ?? null;
   }
 
-  function zoom(multiplier, position) {
+  function zoom(multiplier) {
     if (!view) return;
-    const z = Math.max(.74, Math.min(160, view.z * multiplier));
-    const [px, py] = position ?? [view.cx, view.cy];
-    const factor = (1 - view.z / z) / view.scale;
-    setCamera({ x: view.x + (px - view.cx) * factor,
-      y: view.y + (py - view.cy) * factor, z });
+    setCamera(current => zoomCamera(getView(prepared, size, current), multiplier));
     setHover(null);
   }
 
   useEffect(() => {
+    if (!prepared || !size.width || !size.height) return;
     const node = surface.current;
+    let wheelFrame = 0;
+    let settleTimer;
+    let inputs = [];
     const wheel = event => {
       event.preventDefault();
-      zoom(Math.exp(-event.deltaY * .005), getLocal(event, node));
+      const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? size.height : 1;
+      const delta = event.deltaY * unit;
+      if (!delta) return;
+      inputs.push([Math.exp(-delta * .005), getLocal(event, node)]);
+      setWheelZooming(true);
+      setHover(null);
+      clearTimeout(settleTimer);
+      settleTimer = setTimeout(() => setWheelZooming(false), 160);
+      if (wheelFrame) return;
+
+      // Apply every wheel input against the latest camera, once per frame.
+      wheelFrame = requestAnimationFrame(() => {
+        wheelFrame = 0;
+        const batch = inputs;
+        inputs = [];
+        setCamera(current => batch.reduce((camera, [multiplier, point]) =>
+          zoomCamera(getView(prepared, size, camera), multiplier, point), current));
+      });
     };
     node.addEventListener('wheel', wheel, { passive: false });
-    return () => node.removeEventListener('wheel', wheel);
-  }, [view?.x, view?.y, view?.z, view?.scale, setCamera]);
+    return () => {
+      node.removeEventListener('wheel', wheel);
+      cancelAnimationFrame(wheelFrame);
+      clearTimeout(settleTimer);
+      setWheelZooming(false);
+    };
+  }, [prepared, size, setCamera]);
 
   function pointerDown(event) {
     if (!view || event.button !== 0) return;

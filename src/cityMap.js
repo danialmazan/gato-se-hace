@@ -126,8 +126,31 @@ export function drawStreetDetail(ctx, tiles, scale) {
 }
 
 // Keep labels upright, prioritise longer streets and reserve their screen space.
-export function cityLabels(ctx, tiles, view, size, districts) {
+export function cityLabels(ctx, tiles, view, size, districts, previousLayout) {
   const { scale, x, y, cx, cy } = view;
+  function draw({ name, wx, wy, radians, font, ink, halo }) {
+    ctx.save();
+    ctx.translate((wx - x) * scale + cx, (wy - y) * scale + cy);
+    ctx.rotate(radians);
+    ctx.font = font;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.lineJoin = 'round';
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = halo;
+    ctx.fillStyle = ink;
+    ctx.strokeText(name, 0, 0);
+    ctx.fillText(name, 0, 0);
+    ctx.restore();
+  }
+
+  // Keep the accepted labels anchored to the map while wheel zoom is active.
+  if (previousLayout) {
+    previousLayout.forEach(draw);
+    return previousLayout;
+  }
+
+  const layout = [];
   const boxes = [];
   const names = new Map();
   function label(name, wx, wy, angle, font, ink, halo, maxWidth = Infinity) {
@@ -144,18 +167,9 @@ export function cityLabels(ctx, tiles, view, size, districts) {
     boxes.push({x:px,y:py,w,h});
     if (!names.has(name)) names.set(name, []);
     names.get(name).push([px,py]);
-    ctx.save();
-    ctx.translate(px, py);
-    ctx.rotate(radians);
-    ctx.textAlign = 'center';
-    ctx.textBaseline = 'middle';
-    ctx.lineJoin = 'round';
-    ctx.lineWidth = 3;
-    ctx.strokeStyle = halo;
-    ctx.fillStyle = ink;
-    ctx.strokeText(name, 0, 0);
-    ctx.fillText(name, 0, 0);
-    ctx.restore();
+    const accepted = { name, wx, wy, radians, font, ink, halo };
+    layout.push(accepted);
+    draw(accepted);
   }
   if (scale < .25) for (const [name, dx, dy] of districts) {
     label(name.toUpperCase(), dx, dy, 0, '700 11px "Source Sans 3", sans-serif', '#24453a', '#f8f8e8d9');
@@ -166,11 +180,12 @@ export function cityLabels(ctx, tiles, view, size, districts) {
     label(name, px, py, 0, kind === 'park' ? 'italic 12px Georgia' : '600 13px "Source Sans 3", sans-serif',
       kind === 'park' ? '#45614c' : '#475148', '#f7f5e8e8');
   }
-  if (scale < .095) return;
+  if (scale < .095) return layout;
   const labels = tiles.flatMap(tile => tile.labels).filter(([,px,py,,,layer]) =>
     (layer === 'avenue' || scale > .22) && Math.abs((px-x)*scale) <= size.width && Math.abs((py-y)*scale) <= size.height);
   labels.sort((a,b) => Number(b[5] === 'avenue') - Number(a[5] === 'avenue') || b[4] - a[4]);
   for (const [name, px, py, angle, length] of labels) {
     label(name, px, py, angle, '500 11px "Source Sans 3", sans-serif', '#43473d', '#fffdf3ef', length*scale*1.35);
   }
+  return layout;
 }
